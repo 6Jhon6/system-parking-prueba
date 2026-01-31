@@ -3,7 +3,7 @@
 import type { VehicleEntry } from "@/types/parking"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Timer, ReceiptText, ChevronLeft, Wallet, LogOut, Calendar, Clock, User } from "lucide-react"
+import { Timer, ReceiptText, ChevronLeft, Wallet, LogOut, Calendar } from "lucide-react"
 
 interface ExitPreviewViewProps {
   entry: VehicleEntry
