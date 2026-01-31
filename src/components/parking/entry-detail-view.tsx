@@ -357,7 +357,7 @@ export function EntryDetailView({
 
 /* ===== COMPONENTES AUX ===== */
 
-function Info({ label, value }: { label: string; value: string }) {
+/* function Info({ label, value }: { label: string; value: string }) {
   return (
     <div className="bg-muted/40 p-4 rounded-xl border">
       <p className="text-[10px] uppercase font-black text-muted-foreground">
@@ -366,7 +366,7 @@ function Info({ label, value }: { label: string; value: string }) {
       <p className="font-black text-lg">{value || "-"}</p>
     </div>
   );
-}
+} */
 
 function Field({
   label,

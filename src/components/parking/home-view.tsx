@@ -2,7 +2,7 @@
 
 import type React from "react";
 
-import { Plus, List, LogOut, Car, Wallet, Users } from "lucide-react";
+import { Plus, List, LogOut, Wallet, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 interface HomeViewProps {
